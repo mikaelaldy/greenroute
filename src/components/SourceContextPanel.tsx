@@ -43,25 +43,35 @@ export const SourceContextPanel: React.FC<SourceContextPanelProps> = ({
     }
   };
 
-  const renderSourceCard = (source: SourceSnippet, index: number) => (
-    <div
-      key={`${source.title}-${index}`}
-      className="border border-stone-200/65 rounded-2xl p-4 bg-stone-50/20 hover:bg-stone-50/50 transition-all duration-300"
-    >
+  const renderSourceCard = (source: SourceSnippet, index: number) => {
+    const hasExternalSource =
+      source.sourceUrl && source.sourceUrl !== "#" && source.sourceUrl.startsWith("http");
+
+    return (
+      <div
+        key={`${source.title}-${index}`}
+        className="border border-stone-200/65 rounded-2xl p-4 bg-stone-50/20 hover:bg-stone-50/50 transition-all duration-300"
+      >
       <div className="flex justify-between items-start gap-3 mb-2.5 flex-wrap">
         <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md border flex items-center gap-1.5 ${getCategoryColor(source.category)}`}>
           {getCategoryIcon(source.category)}
           {source.category}
         </span>
 
-        <a
-          href={source.sourceUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-[10px] text-brand-500 hover:text-brand-600 font-bold flex items-center gap-1 hover:underline"
-        >
-          <Link2 className="w-3.5 h-3.5" aria-hidden="true" /> Source Doc
-        </a>
+        {hasExternalSource ? (
+          <a
+            href={source.sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[10px] text-brand-500 hover:text-brand-600 font-bold flex items-center gap-1 hover:underline"
+          >
+            <Link2 className="w-3.5 h-3.5" aria-hidden="true" /> Source Doc
+          </a>
+        ) : (
+          <span className="text-[10px] text-stone-400 font-bold flex items-center gap-1">
+            <FileText className="w-3.5 h-3.5" aria-hidden="true" /> Curated Note
+          </span>
+        )}
       </div>
 
       <h4 className="text-xs font-serif font-bold text-stone-850 mb-2 leading-snug">{source.title}</h4>
@@ -74,8 +84,9 @@ export const SourceContextPanel: React.FC<SourceContextPanelProps> = ({
         <Key className="w-3 h-3 text-brand-500" aria-hidden="true" />
         <span>Reason cited: {source.reasonUsed}</span>
       </div>
-    </div>
-  );
+      </div>
+    );
+  };
 
   const renderSection = (title: string, sectionSources: SourceSnippet[]) => (
     <div className="space-y-3">
@@ -103,7 +114,7 @@ export const SourceContextPanel: React.FC<SourceContextPanelProps> = ({
         <ShieldCheck className="w-5 h-5 text-brand-500" aria-hidden="true" /> Sourced Document Context
       </h3>
       <p className="text-xs text-stone-500 mb-5 leading-relaxed">
-        The planning agent retrieved verified travel guidelines from our index to anchor this itinerary:
+        The planning agent retrieved source-backed or clearly curated travel context from the Elastic index to anchor this itinerary:
       </p>
 
       {sources.length === 0 ? (

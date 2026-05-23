@@ -16,7 +16,31 @@ interface TravelDoc {
   reliability: string;
 }
 
+function loadLocalEnv() {
+  for (const envFile of [".env.local", ".env"]) {
+    const envPath = path.join(process.cwd(), envFile);
+    if (!fs.existsSync(envPath)) continue;
+
+    const lines = fs.readFileSync(envPath, "utf-8").split(/\r?\n/);
+    for (const line of lines) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith("#")) continue;
+
+      const equalsIndex = trimmed.indexOf("=");
+      if (equalsIndex === -1) continue;
+
+      const key = trimmed.slice(0, equalsIndex).trim();
+      const rawValue = trimmed.slice(equalsIndex + 1).trim();
+      if (!key || process.env[key] !== undefined) continue;
+
+      process.env[key] = rawValue.replace(/^["']|["']$/g, "");
+    }
+  }
+}
+
 async function run() {
+  loadLocalEnv();
+
   const endpoint = process.env.ELASTIC_ENDPOINT;
   const apiKey = process.env.ELASTIC_API_KEY;
   const index = process.env.ELASTIC_INDEX || "greenroute_travel_docs";
@@ -88,7 +112,12 @@ async function run() {
 
     if (bulkResponse.errors) {
       console.error("[GreenRoute] Bulk index operations encountered errors:");
-      const erroredDocuments: any[] = [];
+      const erroredDocuments: Array<{
+        status?: number;
+        error: unknown;
+        operation: unknown;
+        document: unknown;
+      }> = [];
       bulkResponse.items.forEach((action, i) => {
         const operation = Object.keys(action)[0] as "index" | "create" | "update" | "delete";
         const item = action[operation];

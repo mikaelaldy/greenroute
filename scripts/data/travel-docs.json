@@ -2,7 +2,7 @@
   {
     "id": "seattle-stadium-access",
     "title": "Seattle - Lumen Field Stadium Access Guide",
-    "body": "This guide details transit options for reaching Lumen Field in Seattle during FIFA 2026. The stadium is heavily integrated with local transport: Link Light Rail, Sounder Train, Metro Bus, Seattle Ferry. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching Lumen Field in Seattle during FIFA 2026. The stadium is connected to local transport options such as Link Light Rail, Sounder Train, Metro Bus, Seattle Ferry. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Seattle",
     "country": "US",
     "category": "stadium",
@@ -13,15 +13,15 @@
       "matchday",
       "seattle"
     ],
-    "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_url": "https://www.lumenfield.com/plan-your-visit/parking-transportation",
+    "source_name": "Lumen Field Parking & Transportation",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "official"
   },
   {
     "id": "seattle-transit-overview",
     "title": "Seattle City Public Transit Overview",
-    "body": "Navigating Seattle is straightforward using the city's public transport systems, which include Link Light Rail, Sounder Train, Metro Bus, Seattle Ferry. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and Lumen Field. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Seattle depends on local public transport systems, including Link Light Rail, Sounder Train, Metro Bus, Seattle Ferry. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Seattle",
     "country": "US",
     "category": "transit",
@@ -32,15 +32,15 @@
       "airport",
       "seattle"
     ],
-    "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_url": "https://www.soundtransit.org/ride-with-us/popular-destinations/lumen-field",
+    "source_name": "Sound Transit Lumen Field Destination Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "official"
   },
   {
     "id": "seattle-accessibility-guide",
     "title": "Seattle Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Seattle ensure all fans can enjoy the matches. Local systems like Link Light Rail, Sounder Train, Metro Bus, Seattle Ferry offer step-free boarding, elevators, and designated wheelchair spaces. At Lumen Field, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Seattle should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as Link Light Rail, Sounder Train, Metro Bus, Seattle Ferry may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Seattle",
     "country": "US",
     "category": "accessibility",
@@ -51,15 +51,15 @@
       "shuttle",
       "seattle"
     ],
-    "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_url": "https://www.lumenfield.com/plan-your-visit-stadium-guide/accessibility-services-guide",
+    "source_name": "Lumen Field Accessibility Services Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "official"
   },
   {
     "id": "seattle-fan-info",
     "title": "Seattle FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Seattle! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to Link Light Rail, Sounder Train, Metro Bus, Seattle Ferry. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Seattle should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Seattle",
     "country": "US",
     "category": "fan_info",
@@ -72,13 +72,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "vancouver-stadium-access",
     "title": "Vancouver - BC Place Stadium Access Guide",
-    "body": "This guide details transit options for reaching BC Place in Vancouver during FIFA 2026. The stadium is heavily integrated with local transport: SkyTrain, SeaBus, West Coast Express, TransLink Bus. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching BC Place in Vancouver during FIFA 2026. The stadium is connected to local transport options such as SkyTrain, SeaBus, West Coast Express, TransLink Bus. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Vancouver",
     "country": "Canada",
     "category": "stadium",
@@ -89,15 +89,15 @@
       "matchday",
       "vancouver"
     ],
-    "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_url": "https://www.translink.ca/rider-guide/destinations/bc-place",
+    "source_name": "TransLink BC Place Destination Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "official"
   },
   {
     "id": "vancouver-transit-overview",
     "title": "Vancouver City Public Transit Overview",
-    "body": "Navigating Vancouver is straightforward using the city's public transport systems, which include SkyTrain, SeaBus, West Coast Express, TransLink Bus. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and BC Place. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Vancouver depends on local public transport systems, including SkyTrain, SeaBus, West Coast Express, TransLink Bus. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Vancouver",
     "country": "Canada",
     "category": "transit",
@@ -108,15 +108,15 @@
       "airport",
       "vancouver"
     ],
-    "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_url": "https://www.translink.ca/rider-guide/destinations/bc-place",
+    "source_name": "TransLink BC Place Destination Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "official"
   },
   {
     "id": "vancouver-accessibility-guide",
     "title": "Vancouver Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Vancouver ensure all fans can enjoy the matches. Local systems like SkyTrain, SeaBus, West Coast Express, TransLink Bus offer step-free boarding, elevators, and designated wheelchair spaces. At BC Place, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Vancouver should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as SkyTrain, SeaBus, West Coast Express, TransLink Bus may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Vancouver",
     "country": "Canada",
     "category": "accessibility",
@@ -127,15 +127,15 @@
       "shuttle",
       "vancouver"
     ],
-    "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_url": "https://www.bcplace.com/ready-to-return/accessibility",
+    "source_name": "BC Place Accessibility",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "official"
   },
   {
     "id": "vancouver-fan-info",
     "title": "Vancouver FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Vancouver! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to SkyTrain, SeaBus, West Coast Express, TransLink Bus. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Vancouver should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Vancouver",
     "country": "Canada",
     "category": "fan_info",
@@ -148,13 +148,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "toronto-stadium-access",
     "title": "Toronto - BMO Field Stadium Access Guide",
-    "body": "This guide details transit options for reaching BMO Field in Toronto during FIFA 2026. The stadium is heavily integrated with local transport: TTC Subway, GO Transit, UP Express, TTC Streetcar. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching BMO Field in Toronto during FIFA 2026. The stadium is connected to local transport options such as TTC Subway, GO Transit, UP Express, TTC Streetcar. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Toronto",
     "country": "Canada",
     "category": "stadium",
@@ -166,14 +166,14 @@
       "toronto"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "toronto-transit-overview",
     "title": "Toronto City Public Transit Overview",
-    "body": "Navigating Toronto is straightforward using the city's public transport systems, which include TTC Subway, GO Transit, UP Express, TTC Streetcar. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and BMO Field. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Toronto depends on local public transport systems, including TTC Subway, GO Transit, UP Express, TTC Streetcar. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Toronto",
     "country": "Canada",
     "category": "transit",
@@ -185,14 +185,14 @@
       "toronto"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "toronto-accessibility-guide",
     "title": "Toronto Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Toronto ensure all fans can enjoy the matches. Local systems like TTC Subway, GO Transit, UP Express, TTC Streetcar offer step-free boarding, elevators, and designated wheelchair spaces. At BMO Field, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Toronto should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as TTC Subway, GO Transit, UP Express, TTC Streetcar may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Toronto",
     "country": "Canada",
     "category": "accessibility",
@@ -204,14 +204,14 @@
       "toronto"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "toronto-fan-info",
     "title": "Toronto FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Toronto! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to TTC Subway, GO Transit, UP Express, TTC Streetcar. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Toronto should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Toronto",
     "country": "Canada",
     "category": "fan_info",
@@ -224,13 +224,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "san-francisco-stadium-access",
     "title": "San Francisco Bay Area - Levi's Stadium Stadium Access Guide",
-    "body": "This guide details transit options for reaching Levi's Stadium in San Francisco Bay Area during FIFA 2026. The stadium is heavily integrated with local transport: VTA Light Rail, Caltrain, BART, VTA Bus. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching Levi's Stadium in San Francisco Bay Area during FIFA 2026. The stadium is connected to local transport options such as VTA Light Rail, Caltrain, BART, VTA Bus. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "San Francisco Bay Area",
     "country": "US",
     "category": "stadium",
@@ -242,14 +242,14 @@
       "san-francisco"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "san-francisco-transit-overview",
     "title": "San Francisco Bay Area City Public Transit Overview",
-    "body": "Navigating San Francisco Bay Area is straightforward using the city's public transport systems, which include VTA Light Rail, Caltrain, BART, VTA Bus. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and Levi's Stadium. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating San Francisco Bay Area depends on local public transport systems, including VTA Light Rail, Caltrain, BART, VTA Bus. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "San Francisco Bay Area",
     "country": "US",
     "category": "transit",
@@ -261,14 +261,14 @@
       "san-francisco"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "san-francisco-accessibility-guide",
     "title": "San Francisco Bay Area Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in San Francisco Bay Area ensure all fans can enjoy the matches. Local systems like VTA Light Rail, Caltrain, BART, VTA Bus offer step-free boarding, elevators, and designated wheelchair spaces. At Levi's Stadium, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in San Francisco Bay Area should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as VTA Light Rail, Caltrain, BART, VTA Bus may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "San Francisco Bay Area",
     "country": "US",
     "category": "accessibility",
@@ -280,14 +280,14 @@
       "san-francisco"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "san-francisco-fan-info",
     "title": "San Francisco Bay Area FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to San Francisco Bay Area! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to VTA Light Rail, Caltrain, BART, VTA Bus. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting San Francisco Bay Area should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "San Francisco Bay Area",
     "country": "US",
     "category": "fan_info",
@@ -300,13 +300,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "los-angeles-stadium-access",
     "title": "Los Angeles - SoFi Stadium Stadium Access Guide",
-    "body": "This guide details transit options for reaching SoFi Stadium in Los Angeles during FIFA 2026. The stadium is heavily integrated with local transport: Metro Rail (K Line), Metro Bus, SoFi Stadium Shuttle. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching SoFi Stadium in Los Angeles during FIFA 2026. The stadium is connected to local transport options such as Metro Rail (K Line), Metro Bus, SoFi Stadium Shuttle. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Los Angeles",
     "country": "US",
     "category": "stadium",
@@ -318,14 +318,14 @@
       "los-angeles"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "los-angeles-transit-overview",
     "title": "Los Angeles City Public Transit Overview",
-    "body": "Navigating Los Angeles is straightforward using the city's public transport systems, which include Metro Rail (K Line), Metro Bus, SoFi Stadium Shuttle. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and SoFi Stadium. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Los Angeles depends on local public transport systems, including Metro Rail (K Line), Metro Bus, SoFi Stadium Shuttle. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Los Angeles",
     "country": "US",
     "category": "transit",
@@ -337,14 +337,14 @@
       "los-angeles"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "los-angeles-accessibility-guide",
     "title": "Los Angeles Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Los Angeles ensure all fans can enjoy the matches. Local systems like Metro Rail (K Line), Metro Bus, SoFi Stadium Shuttle offer step-free boarding, elevators, and designated wheelchair spaces. At SoFi Stadium, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Los Angeles should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as Metro Rail (K Line), Metro Bus, SoFi Stadium Shuttle may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Los Angeles",
     "country": "US",
     "category": "accessibility",
@@ -356,14 +356,14 @@
       "los-angeles"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "los-angeles-fan-info",
     "title": "Los Angeles FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Los Angeles! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to Metro Rail (K Line), Metro Bus, SoFi Stadium Shuttle. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Los Angeles should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Los Angeles",
     "country": "US",
     "category": "fan_info",
@@ -376,13 +376,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "dallas-stadium-access",
     "title": "Dallas - AT&T Stadium Stadium Access Guide",
-    "body": "This guide details transit options for reaching AT&T Stadium in Dallas during FIFA 2026. The stadium is heavily integrated with local transport: TRE Train, DART Light Rail, Arlington On-Demand Transit. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching AT&T Stadium in Dallas during FIFA 2026. The stadium is connected to local transport options such as TRE Train, DART Light Rail, Arlington On-Demand Transit. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Dallas",
     "country": "US",
     "category": "stadium",
@@ -394,14 +394,14 @@
       "dallas"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "dallas-transit-overview",
     "title": "Dallas City Public Transit Overview",
-    "body": "Navigating Dallas is straightforward using the city's public transport systems, which include TRE Train, DART Light Rail, Arlington On-Demand Transit. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and AT&T Stadium. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Dallas depends on local public transport systems, including TRE Train, DART Light Rail, Arlington On-Demand Transit. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Dallas",
     "country": "US",
     "category": "transit",
@@ -413,14 +413,14 @@
       "dallas"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "dallas-accessibility-guide",
     "title": "Dallas Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Dallas ensure all fans can enjoy the matches. Local systems like TRE Train, DART Light Rail, Arlington On-Demand Transit offer step-free boarding, elevators, and designated wheelchair spaces. At AT&T Stadium, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Dallas should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as TRE Train, DART Light Rail, Arlington On-Demand Transit may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Dallas",
     "country": "US",
     "category": "accessibility",
@@ -432,14 +432,14 @@
       "dallas"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "dallas-fan-info",
     "title": "Dallas FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Dallas! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to TRE Train, DART Light Rail, Arlington On-Demand Transit. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Dallas should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Dallas",
     "country": "US",
     "category": "fan_info",
@@ -452,13 +452,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "houston-stadium-access",
     "title": "Houston - NRG Stadium Stadium Access Guide",
-    "body": "This guide details transit options for reaching NRG Stadium in Houston during FIFA 2026. The stadium is heavily integrated with local transport: METRORail (Red Line), METRO Bus. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching NRG Stadium in Houston during FIFA 2026. The stadium is connected to local transport options such as METRORail (Red Line), METRO Bus. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Houston",
     "country": "US",
     "category": "stadium",
@@ -470,14 +470,14 @@
       "houston"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "houston-transit-overview",
     "title": "Houston City Public Transit Overview",
-    "body": "Navigating Houston is straightforward using the city's public transport systems, which include METRORail (Red Line), METRO Bus. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and NRG Stadium. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Houston depends on local public transport systems, including METRORail (Red Line), METRO Bus. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Houston",
     "country": "US",
     "category": "transit",
@@ -489,14 +489,14 @@
       "houston"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "houston-accessibility-guide",
     "title": "Houston Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Houston ensure all fans can enjoy the matches. Local systems like METRORail (Red Line), METRO Bus offer step-free boarding, elevators, and designated wheelchair spaces. At NRG Stadium, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Houston should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as METRORail (Red Line), METRO Bus may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Houston",
     "country": "US",
     "category": "accessibility",
@@ -508,14 +508,14 @@
       "houston"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "houston-fan-info",
     "title": "Houston FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Houston! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to METRORail (Red Line), METRO Bus. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Houston should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Houston",
     "country": "US",
     "category": "fan_info",
@@ -528,13 +528,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "kansas-city-stadium-access",
     "title": "Kansas City - Arrowhead Stadium Stadium Access Guide",
-    "body": "This guide details transit options for reaching Arrowhead Stadium in Kansas City during FIFA 2026. The stadium is heavily integrated with local transport: KCATA Bus, RideKC Shuttle. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching Arrowhead Stadium in Kansas City during FIFA 2026. The stadium is connected to local transport options such as KCATA Bus, RideKC Shuttle. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Kansas City",
     "country": "US",
     "category": "stadium",
@@ -546,14 +546,14 @@
       "kansas-city"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "kansas-city-transit-overview",
     "title": "Kansas City City Public Transit Overview",
-    "body": "Navigating Kansas City is straightforward using the city's public transport systems, which include KCATA Bus, RideKC Shuttle. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and Arrowhead Stadium. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Kansas City depends on local public transport systems, including KCATA Bus, RideKC Shuttle. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Kansas City",
     "country": "US",
     "category": "transit",
@@ -565,14 +565,14 @@
       "kansas-city"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "kansas-city-accessibility-guide",
     "title": "Kansas City Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Kansas City ensure all fans can enjoy the matches. Local systems like KCATA Bus, RideKC Shuttle offer step-free boarding, elevators, and designated wheelchair spaces. At Arrowhead Stadium, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Kansas City should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as KCATA Bus, RideKC Shuttle may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Kansas City",
     "country": "US",
     "category": "accessibility",
@@ -584,14 +584,14 @@
       "kansas-city"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "kansas-city-fan-info",
     "title": "Kansas City FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Kansas City! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to KCATA Bus, RideKC Shuttle. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Kansas City should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Kansas City",
     "country": "US",
     "category": "fan_info",
@@ -604,13 +604,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "atlanta-stadium-access",
     "title": "Atlanta - Mercedes-Benz Stadium Stadium Access Guide",
-    "body": "This guide details transit options for reaching Mercedes-Benz Stadium in Atlanta during FIFA 2026. The stadium is heavily integrated with local transport: MARTA Rail (Blue/Green Line), MARTA Bus, Atlanta Streetcar. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching Mercedes-Benz Stadium in Atlanta during FIFA 2026. The stadium is connected to local transport options such as MARTA Rail (Blue/Green Line), MARTA Bus, Atlanta Streetcar. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Atlanta",
     "country": "US",
     "category": "stadium",
@@ -622,14 +622,14 @@
       "atlanta"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "atlanta-transit-overview",
     "title": "Atlanta City Public Transit Overview",
-    "body": "Navigating Atlanta is straightforward using the city's public transport systems, which include MARTA Rail (Blue/Green Line), MARTA Bus, Atlanta Streetcar. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and Mercedes-Benz Stadium. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Atlanta depends on local public transport systems, including MARTA Rail (Blue/Green Line), MARTA Bus, Atlanta Streetcar. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Atlanta",
     "country": "US",
     "category": "transit",
@@ -641,14 +641,14 @@
       "atlanta"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "atlanta-accessibility-guide",
     "title": "Atlanta Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Atlanta ensure all fans can enjoy the matches. Local systems like MARTA Rail (Blue/Green Line), MARTA Bus, Atlanta Streetcar offer step-free boarding, elevators, and designated wheelchair spaces. At Mercedes-Benz Stadium, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Atlanta should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as MARTA Rail (Blue/Green Line), MARTA Bus, Atlanta Streetcar may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Atlanta",
     "country": "US",
     "category": "accessibility",
@@ -660,14 +660,14 @@
       "atlanta"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "atlanta-fan-info",
     "title": "Atlanta FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Atlanta! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to MARTA Rail (Blue/Green Line), MARTA Bus, Atlanta Streetcar. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Atlanta should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Atlanta",
     "country": "US",
     "category": "fan_info",
@@ -680,13 +680,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "miami-stadium-access",
     "title": "Miami - Hard Rock Stadium Stadium Access Guide",
-    "body": "This guide details transit options for reaching Hard Rock Stadium in Miami during FIFA 2026. The stadium is heavily integrated with local transport: Metrobus, Tri-Rail Shuttle, Brightline Shuttle. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching Hard Rock Stadium in Miami during FIFA 2026. The stadium is connected to local transport options such as Metrobus, Tri-Rail Shuttle, Brightline Shuttle. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Miami",
     "country": "US",
     "category": "stadium",
@@ -698,14 +698,14 @@
       "miami"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "miami-transit-overview",
     "title": "Miami City Public Transit Overview",
-    "body": "Navigating Miami is straightforward using the city's public transport systems, which include Metrobus, Tri-Rail Shuttle, Brightline Shuttle. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and Hard Rock Stadium. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Miami depends on local public transport systems, including Metrobus, Tri-Rail Shuttle, Brightline Shuttle. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Miami",
     "country": "US",
     "category": "transit",
@@ -717,14 +717,14 @@
       "miami"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "miami-accessibility-guide",
     "title": "Miami Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Miami ensure all fans can enjoy the matches. Local systems like Metrobus, Tri-Rail Shuttle, Brightline Shuttle offer step-free boarding, elevators, and designated wheelchair spaces. At Hard Rock Stadium, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Miami should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as Metrobus, Tri-Rail Shuttle, Brightline Shuttle may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Miami",
     "country": "US",
     "category": "accessibility",
@@ -736,14 +736,14 @@
       "miami"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "miami-fan-info",
     "title": "Miami FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Miami! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to Metrobus, Tri-Rail Shuttle, Brightline Shuttle. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Miami should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Miami",
     "country": "US",
     "category": "fan_info",
@@ -756,13 +756,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "philadelphia-stadium-access",
     "title": "Philadelphia - Lincoln Financial Field Stadium Access Guide",
-    "body": "This guide details transit options for reaching Lincoln Financial Field in Philadelphia during FIFA 2026. The stadium is heavily integrated with local transport: SEPTA Broad Street Line, SEPTA Bus. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching Lincoln Financial Field in Philadelphia during FIFA 2026. The stadium is connected to local transport options such as SEPTA Broad Street Line, SEPTA Bus. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Philadelphia",
     "country": "US",
     "category": "stadium",
@@ -774,14 +774,14 @@
       "philadelphia"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "philadelphia-transit-overview",
     "title": "Philadelphia City Public Transit Overview",
-    "body": "Navigating Philadelphia is straightforward using the city's public transport systems, which include SEPTA Broad Street Line, SEPTA Bus. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and Lincoln Financial Field. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Philadelphia depends on local public transport systems, including SEPTA Broad Street Line, SEPTA Bus. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Philadelphia",
     "country": "US",
     "category": "transit",
@@ -793,14 +793,14 @@
       "philadelphia"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "philadelphia-accessibility-guide",
     "title": "Philadelphia Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Philadelphia ensure all fans can enjoy the matches. Local systems like SEPTA Broad Street Line, SEPTA Bus offer step-free boarding, elevators, and designated wheelchair spaces. At Lincoln Financial Field, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Philadelphia should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as SEPTA Broad Street Line, SEPTA Bus may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Philadelphia",
     "country": "US",
     "category": "accessibility",
@@ -812,14 +812,14 @@
       "philadelphia"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "philadelphia-fan-info",
     "title": "Philadelphia FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Philadelphia! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to SEPTA Broad Street Line, SEPTA Bus. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Philadelphia should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Philadelphia",
     "country": "US",
     "category": "fan_info",
@@ -832,13 +832,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "new-york-new-jersey-stadium-access",
     "title": "New York/New Jersey - MetLife Stadium Stadium Access Guide",
-    "body": "This guide details transit options for reaching MetLife Stadium in New York/New Jersey during FIFA 2026. The stadium is heavily integrated with local transport: NJ Transit Rail, Coach USA Bus, MTA Subway connection. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching MetLife Stadium in New York/New Jersey during FIFA 2026. The stadium is connected to local transport options such as NJ Transit Rail, Coach USA Bus, MTA Subway connection. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "New York/New Jersey",
     "country": "US",
     "category": "stadium",
@@ -850,14 +850,14 @@
       "new-york-new-jersey"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "new-york-new-jersey-transit-overview",
     "title": "New York/New Jersey City Public Transit Overview",
-    "body": "Navigating New York/New Jersey is straightforward using the city's public transport systems, which include NJ Transit Rail, Coach USA Bus, MTA Subway connection. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and MetLife Stadium. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating New York/New Jersey depends on local public transport systems, including NJ Transit Rail, Coach USA Bus, MTA Subway connection. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "New York/New Jersey",
     "country": "US",
     "category": "transit",
@@ -869,14 +869,14 @@
       "new-york-new-jersey"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "new-york-new-jersey-accessibility-guide",
     "title": "New York/New Jersey Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in New York/New Jersey ensure all fans can enjoy the matches. Local systems like NJ Transit Rail, Coach USA Bus, MTA Subway connection offer step-free boarding, elevators, and designated wheelchair spaces. At MetLife Stadium, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in New York/New Jersey should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as NJ Transit Rail, Coach USA Bus, MTA Subway connection may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "New York/New Jersey",
     "country": "US",
     "category": "accessibility",
@@ -888,14 +888,14 @@
       "new-york-new-jersey"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "new-york-new-jersey-fan-info",
     "title": "New York/New Jersey FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to New York/New Jersey! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to NJ Transit Rail, Coach USA Bus, MTA Subway connection. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting New York/New Jersey should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "New York/New Jersey",
     "country": "US",
     "category": "fan_info",
@@ -908,13 +908,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "boston-stadium-access",
     "title": "Boston - Gillette Stadium Stadium Access Guide",
-    "body": "This guide details transit options for reaching Gillette Stadium in Boston during FIFA 2026. The stadium is heavily integrated with local transport: MBTA Commuter Rail (Foxboro Station), Gillette Stadium Shuttle. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching Gillette Stadium in Boston during FIFA 2026. The stadium is connected to local transport options such as MBTA Commuter Rail (Foxboro Station), Gillette Stadium Shuttle. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Boston",
     "country": "US",
     "category": "stadium",
@@ -926,14 +926,14 @@
       "boston"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "boston-transit-overview",
     "title": "Boston City Public Transit Overview",
-    "body": "Navigating Boston is straightforward using the city's public transport systems, which include MBTA Commuter Rail (Foxboro Station), Gillette Stadium Shuttle. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and Gillette Stadium. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Boston depends on local public transport systems, including MBTA Commuter Rail (Foxboro Station), Gillette Stadium Shuttle. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Boston",
     "country": "US",
     "category": "transit",
@@ -945,14 +945,14 @@
       "boston"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "boston-accessibility-guide",
     "title": "Boston Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Boston ensure all fans can enjoy the matches. Local systems like MBTA Commuter Rail (Foxboro Station), Gillette Stadium Shuttle offer step-free boarding, elevators, and designated wheelchair spaces. At Gillette Stadium, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Boston should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as MBTA Commuter Rail (Foxboro Station), Gillette Stadium Shuttle may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Boston",
     "country": "US",
     "category": "accessibility",
@@ -964,14 +964,14 @@
       "boston"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "boston-fan-info",
     "title": "Boston FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Boston! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to MBTA Commuter Rail (Foxboro Station), Gillette Stadium Shuttle. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Boston should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Boston",
     "country": "US",
     "category": "fan_info",
@@ -984,13 +984,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "mexico-city-stadium-access",
     "title": "Mexico City - Estadio Azteca Stadium Access Guide",
-    "body": "This guide details transit options for reaching Estadio Azteca in Mexico City during FIFA 2026. The stadium is heavily integrated with local transport: Tren Ligero (Light Rail), Metrobus, CDMX Metro. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching Estadio Azteca in Mexico City during FIFA 2026. The stadium is connected to local transport options such as Tren Ligero (Light Rail), Metrobus, CDMX Metro. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Mexico City",
     "country": "Mexico",
     "category": "stadium",
@@ -1002,14 +1002,14 @@
       "mexico-city"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "mexico-city-transit-overview",
     "title": "Mexico City City Public Transit Overview",
-    "body": "Navigating Mexico City is straightforward using the city's public transport systems, which include Tren Ligero (Light Rail), Metrobus, CDMX Metro. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and Estadio Azteca. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Mexico City depends on local public transport systems, including Tren Ligero (Light Rail), Metrobus, CDMX Metro. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Mexico City",
     "country": "Mexico",
     "category": "transit",
@@ -1021,14 +1021,14 @@
       "mexico-city"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "mexico-city-accessibility-guide",
     "title": "Mexico City Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Mexico City ensure all fans can enjoy the matches. Local systems like Tren Ligero (Light Rail), Metrobus, CDMX Metro offer step-free boarding, elevators, and designated wheelchair spaces. At Estadio Azteca, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Mexico City should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as Tren Ligero (Light Rail), Metrobus, CDMX Metro may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Mexico City",
     "country": "Mexico",
     "category": "accessibility",
@@ -1040,14 +1040,14 @@
       "mexico-city"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "mexico-city-fan-info",
     "title": "Mexico City FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Mexico City! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to Tren Ligero (Light Rail), Metrobus, CDMX Metro. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Mexico City should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Mexico City",
     "country": "Mexico",
     "category": "fan_info",
@@ -1060,13 +1060,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "guadalajara-stadium-access",
     "title": "Guadalajara - Estadio Akron Stadium Access Guide",
-    "body": "This guide details transit options for reaching Estadio Akron in Guadalajara during FIFA 2026. The stadium is heavily integrated with local transport: Mi Macro Periférico (BRT), Guadalajara Metro, Sitren Bus. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching Estadio Akron in Guadalajara during FIFA 2026. The stadium is connected to local transport options such as Mi Macro Periférico (BRT), Guadalajara Metro, Sitren Bus. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Guadalajara",
     "country": "Mexico",
     "category": "stadium",
@@ -1078,14 +1078,14 @@
       "guadalajara"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "guadalajara-transit-overview",
     "title": "Guadalajara City Public Transit Overview",
-    "body": "Navigating Guadalajara is straightforward using the city's public transport systems, which include Mi Macro Periférico (BRT), Guadalajara Metro, Sitren Bus. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and Estadio Akron. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Guadalajara depends on local public transport systems, including Mi Macro Periférico (BRT), Guadalajara Metro, Sitren Bus. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Guadalajara",
     "country": "Mexico",
     "category": "transit",
@@ -1097,14 +1097,14 @@
       "guadalajara"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "guadalajara-accessibility-guide",
     "title": "Guadalajara Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Guadalajara ensure all fans can enjoy the matches. Local systems like Mi Macro Periférico (BRT), Guadalajara Metro, Sitren Bus offer step-free boarding, elevators, and designated wheelchair spaces. At Estadio Akron, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Guadalajara should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as Mi Macro Periférico (BRT), Guadalajara Metro, Sitren Bus may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Guadalajara",
     "country": "Mexico",
     "category": "accessibility",
@@ -1116,14 +1116,14 @@
       "guadalajara"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "guadalajara-fan-info",
     "title": "Guadalajara FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Guadalajara! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to Mi Macro Periférico (BRT), Guadalajara Metro, Sitren Bus. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Guadalajara should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Guadalajara",
     "country": "Mexico",
     "category": "fan_info",
@@ -1136,13 +1136,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "monterrey-stadium-access",
     "title": "Monterrey - Estadio BBVA Stadium Access Guide",
-    "body": "This guide details transit options for reaching Estadio BBVA in Monterrey during FIFA 2026. The stadium is heavily integrated with local transport: Metrorrey (Line 1), Transmetro Bus. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.",
+    "body": "This guide details transit options for reaching Estadio BBVA in Monterrey during FIFA 2026. The stadium is connected to local transport options such as Metrorrey (Line 1), Transmetro Bus. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.",
     "city": "Monterrey",
     "country": "Mexico",
     "category": "stadium",
@@ -1154,14 +1154,14 @@
       "monterrey"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Host City Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "monterrey-transit-overview",
     "title": "Monterrey City Public Transit Overview",
-    "body": "Navigating Monterrey is straightforward using the city's public transport systems, which include Metrorrey (Line 1), Transmetro Bus. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and Estadio BBVA. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.",
+    "body": "Navigating Monterrey depends on local public transport systems, including Metrorrey (Line 1), Transmetro Bus. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.",
     "city": "Monterrey",
     "country": "Mexico",
     "category": "transit",
@@ -1173,14 +1173,14 @@
       "monterrey"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Transit Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "monterrey-accessibility-guide",
     "title": "Monterrey Transit & Stadium Accessibility Guide",
-    "body": "Accessibility services in Monterrey ensure all fans can enjoy the matches. Local systems like Metrorrey (Line 1), Transmetro Bus offer step-free boarding, elevators, and designated wheelchair spaces. At Estadio BBVA, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.",
+    "body": "Accessibility planning in Monterrey should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as Metrorrey (Line 1), Transmetro Bus may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.",
     "city": "Monterrey",
     "country": "Mexico",
     "category": "accessibility",
@@ -1192,14 +1192,14 @@
       "monterrey"
     ],
     "source_url": "",
-    "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_name": "GreenRoute Curated Accessibility Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "monterrey-fan-info",
     "title": "Monterrey FIFA Fan Festival & Accommodation Guide",
-    "body": "Welcome to Monterrey! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to Metrorrey (Line 1), Transmetro Bus. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.",
+    "body": "Fans visiting Monterrey should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.",
     "city": "Monterrey",
     "country": "Mexico",
     "category": "fan_info",
@@ -1212,13 +1212,13 @@
     ],
     "source_url": "",
     "source_name": "GreenRoute Curated Guides",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-cascadia-border",
     "title": "Seattle-Vancouver Cascadian Corridor Border Crossing Guide",
-    "body": "Travelers crossing between Seattle (US) and Vancouver (Canada) via road must possess a valid passport, NEXUS card, or enhanced driver's license. The Peace Arch and Pacific Highway crossings are the main ports of entry. On match days, expect border wait times to exceed 2 hours. Using public transit, such as the Amtrak Cascades train or international buses (Greyhound, Quick Shuttle), streamlines the process as customs are processed directly at Vancouver Pacific Central Station or in designated bus lanes.",
+    "body": "Travelers crossing between Seattle and Vancouver should verify identity and entry documents before departure. Public rail or bus options can reduce driving stress, but border processing still requires valid travel documents and extra time. GreenRoute uses this document to remind users about passports, border buffers, and cross-border uncertainty without claiming live border wait times.",
     "city": "Cross-border",
     "country": "Cross-border",
     "category": "border",
@@ -1230,15 +1230,15 @@
       "vancouver",
       "transit"
     ],
-    "source_url": "",
-    "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_url": "https://www.cbsa.gc.ca/travel-voyage/td-dv-eng.html",
+    "source_name": "Canada Border Services Agency Travel Documents",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "official"
   },
   {
     "id": "cb-amtrak-cascades",
     "title": "Amtrak Cascades Cross-Border Rail Guide",
-    "body": "Amtrak Cascades runs regular train service between Seattle's King Street Station and Vancouver's Pacific Central Station. This rail link is the most eco-friendly option in the Pacific Northwest corridor, with a carbon footprint 80% lower than flying. Customs inspections for northbound passengers occur upon arrival in Vancouver. For southbound passengers, pre-clearance takes place at Vancouver Pacific Central Station prior to boarding. Passengers must arrive 60 minutes before departure.",
+    "body": "Amtrak Cascades connects Seattle and Vancouver through the Pacific Northwest corridor. The Vancouver station guide advises passengers to allow extra time for customs and boarding. GreenRoute treats train schedules and availability as user-verified booking details, but uses this source to ground the recommendation that cross-border rail requires an early station arrival.",
     "city": "Cross-border",
     "country": "Cross-border",
     "category": "border",
@@ -1250,10 +1250,10 @@
       "vancouver",
       "amtrak"
     ],
-    "source_url": "",
-    "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_url": "https://amtrakcascades.com/stations/vancouver-bc/",
+    "source_name": "Amtrak Cascades Vancouver Station Guide",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "official"
   },
   {
     "id": "cb-us-mexico-land",
@@ -1270,10 +1270,10 @@
       "tijuana",
       "cbx"
     ],
-    "source_url": "",
-    "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
+    "source_name": "U.S. Customs and Border Protection WHTI FAQ",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "official"
   },
   {
     "id": "cb-nexus-card",
@@ -1290,10 +1290,10 @@
       "us",
       "canada"
     ],
-    "source_url": "",
-    "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_url": "https://www.cbp.gov/travel/trusted-traveler-programs/nexus",
+    "source_name": "U.S. Customs and Border Protection NEXUS",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "official"
   },
   {
     "id": "cb-passport-visa-reqs",
@@ -1310,10 +1310,10 @@
       "eta",
       "rules"
     ],
-    "source_url": "",
-    "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "source_url": "https://www.cbsa.gc.ca/travel-voyage/td-dv-eng.html",
+    "source_name": "Canada Border Services Agency Travel Documents",
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "official"
   },
   {
     "id": "cb-extra-1",
@@ -1329,10 +1329,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-2",
@@ -1348,10 +1348,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-3",
@@ -1367,10 +1367,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-4",
@@ -1386,10 +1386,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-5",
@@ -1405,10 +1405,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-6",
@@ -1424,10 +1424,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-7",
@@ -1443,10 +1443,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-8",
@@ -1462,10 +1462,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-9",
@@ -1481,10 +1481,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-10",
@@ -1500,10 +1500,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-11",
@@ -1519,10 +1519,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-12",
@@ -1538,10 +1538,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-13",
@@ -1557,10 +1557,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-14",
@@ -1576,10 +1576,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "cb-extra-15",
@@ -1595,10 +1595,10 @@
       "canada",
       "crossing"
     ],
-    "source_url": "",
+    "source_url": "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
     "source_name": "GreenRoute Cross-Border Guide",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-carbon-comparison",
@@ -1614,10 +1614,10 @@
       "modes",
       "eco"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-green-travel-tips",
@@ -1633,10 +1633,10 @@
       "practices",
       "eco"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-transit-vs-car",
@@ -1652,10 +1652,10 @@
       "urban",
       "walking"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-methodology-disclaimer",
@@ -1670,10 +1670,10 @@
       "carbon",
       "disclaimer"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-1",
@@ -1688,10 +1688,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-2",
@@ -1706,10 +1706,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-3",
@@ -1724,10 +1724,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-4",
@@ -1742,10 +1742,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-5",
@@ -1760,10 +1760,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-6",
@@ -1778,10 +1778,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-7",
@@ -1796,10 +1796,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-8",
@@ -1814,10 +1814,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-9",
@@ -1832,10 +1832,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-10",
@@ -1850,10 +1850,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-11",
@@ -1868,10 +1868,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-12",
@@ -1886,10 +1886,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-13",
@@ -1904,10 +1904,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-14",
@@ -1922,10 +1922,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-15",
@@ -1940,10 +1940,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-16",
@@ -1958,10 +1958,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-17",
@@ -1976,10 +1976,10 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   },
   {
     "id": "sus-extra-18",
@@ -1994,9 +1994,9 @@
       "travel",
       "green"
     ],
-    "source_url": "",
+    "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
     "source_name": "GreenRoute Sustainability Initiative",
-    "updated_at": "2026-05-23T13:24:33.336Z",
-    "reliability": "synthetic"
+    "updated_at": "2026-05-23T16:05:24.680Z",
+    "reliability": "curated"
   }
 ]

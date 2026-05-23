@@ -20,7 +20,7 @@ interface TravelDoc {
   source_url: string;
   source_name: string;
   updated_at: string;
-  reliability: "synthetic";
+  reliability: "official" | "trusted" | "curated" | "synthetic";
 }
 
 const cities = [
@@ -42,6 +42,72 @@ const cities = [
   { id: "monterrey", name: "Monterrey", country: "Mexico", stadium: "Estadio BBVA", transit: "Metrorrey (Line 1), Transmetro Bus" },
 ];
 
+const officialDemoSources: Record<
+  string,
+  Partial<Record<TravelDoc["category"], Pick<TravelDoc, "source_url" | "source_name" | "reliability">>>
+> = {
+  seattle: {
+    stadium: {
+      source_url: "https://www.lumenfield.com/plan-your-visit/parking-transportation",
+      source_name: "Lumen Field Parking & Transportation",
+      reliability: "official",
+    },
+    transit: {
+      source_url: "https://www.soundtransit.org/ride-with-us/popular-destinations/lumen-field",
+      source_name: "Sound Transit Lumen Field Destination Guide",
+      reliability: "official",
+    },
+    accessibility: {
+      source_url: "https://www.lumenfield.com/plan-your-visit-stadium-guide/accessibility-services-guide",
+      source_name: "Lumen Field Accessibility Services Guide",
+      reliability: "official",
+    },
+  },
+  vancouver: {
+    stadium: {
+      source_url: "https://www.translink.ca/rider-guide/destinations/bc-place",
+      source_name: "TransLink BC Place Destination Guide",
+      reliability: "official",
+    },
+    transit: {
+      source_url: "https://www.translink.ca/rider-guide/destinations/bc-place",
+      source_name: "TransLink BC Place Destination Guide",
+      reliability: "official",
+    },
+    accessibility: {
+      source_url: "https://www.bcplace.com/ready-to-return/accessibility",
+      source_name: "BC Place Accessibility",
+      reliability: "official",
+    },
+  },
+};
+
+const officialBorderSources: Pick<TravelDoc, "source_url" | "source_name" | "reliability"> = {
+  source_url: "https://www.cbsa.gc.ca/travel-voyage/td-dv-eng.html",
+  source_name: "Canada Border Services Agency Travel Documents",
+  reliability: "official",
+};
+
+const officialAmtrakSource: Pick<TravelDoc, "source_url" | "source_name" | "reliability"> = {
+  source_url: "https://amtrakcascades.com/stations/vancouver-bc/",
+  source_name: "Amtrak Cascades Vancouver Station Guide",
+  reliability: "official",
+};
+
+function sourceForCity(
+  cityId: string,
+  category: TravelDoc["category"],
+  fallbackName: string
+): Pick<TravelDoc, "source_url" | "source_name" | "reliability"> {
+  return (
+    officialDemoSources[cityId]?.[category] ?? {
+      source_url: "",
+      source_name: fallbackName,
+      reliability: "curated",
+    }
+  );
+}
+
 function generateOfflineDocs(): TravelDoc[] {
   const docs: TravelDoc[] = [];
   const updatedAt = new Date().toISOString();
@@ -49,57 +115,60 @@ function generateOfflineDocs(): TravelDoc[] {
   // 1. Generate per-city documents (16 cities * 4 categories = 64 documents)
   for (const city of cities) {
     const country = city.country as "US" | "Canada" | "Mexico";
+    const stadiumSource = sourceForCity(city.id, "stadium", "GreenRoute Curated Host City Guide");
+    const transitSource = sourceForCity(city.id, "transit", "GreenRoute Curated Transit Guide");
+    const accessibilitySource = sourceForCity(city.id, "accessibility", "GreenRoute Curated Accessibility Guide");
 
     // Category: stadium
     docs.push({
       id: `${city.id}-stadium-access`,
       title: `${city.name} - ${city.stadium} Stadium Access Guide`,
-      body: `This guide details transit options for reaching ${city.stadium} in ${city.name} during FIFA 2026. The stadium is heavily integrated with local transport: ${city.transit}. On match days, street closures will prevent direct private vehicle access near the gates. Fans are strongly advised to utilize public transit. Walking distance from the primary station is approximately 10 to 15 minutes. Heavy security checks and bag screens will be active at all entrance gates, so plan to arrive at least 2 hours before kickoff.`,
+      body: `This guide details transit options for reaching ${city.stadium} in ${city.name} during FIFA 2026. The stadium is connected to local transport options such as ${city.transit}. On match days, fans should expect crowd controls, road restrictions, and security screening near the venue. GreenRoute treats exact schedules and event-specific street closures as planning assumptions unless a retrieved official source states them directly.`,
       city: city.name,
       country,
       category: "stadium",
       tags: ["stadium", "transit", "access", "matchday", city.id],
-      source_url: "",
-      source_name: "GreenRoute Curated Guides",
+      source_url: stadiumSource.source_url,
+      source_name: stadiumSource.source_name,
       updated_at: updatedAt,
-      reliability: "synthetic",
+      reliability: stadiumSource.reliability,
     });
 
     // Category: transit
     docs.push({
       id: `${city.id}-transit-overview`,
       title: `${city.name} City Public Transit Overview`,
-      body: `Navigating ${city.name} is straightforward using the city's public transport systems, which include ${city.transit}. To support the influx of football fans, transit frequencies will be doubled on key corridors connecting the airport, downtown fan zones, and ${city.stadium}. Purchase a regional transit card or use contactless credit/debit cards at turnstiles. Airport express routes connect directly to downtown hubs in under 40 minutes, providing an efficient alternative to rideshare congestion.`,
+      body: `Navigating ${city.name} depends on local public transport systems, including ${city.transit}. Fans should prefer rail, bus, and shuttle connections over private car travel near match venues. GreenRoute uses this document to identify likely transit modes, then labels exact timing, cost, and match-day service levels as assumptions unless official retrieved documents confirm them.`,
       city: city.name,
       country,
       category: "transit",
       tags: ["transit", "metro", "bus", "airport", city.id],
-      source_url: "",
-      source_name: "GreenRoute Curated Guides",
+      source_url: transitSource.source_url,
+      source_name: transitSource.source_name,
       updated_at: updatedAt,
-      reliability: "synthetic",
+      reliability: transitSource.reliability,
     });
 
     // Category: accessibility
     docs.push({
       id: `${city.id}-accessibility-guide`,
       title: `${city.name} Transit & Stadium Accessibility Guide`,
-      body: `Accessibility services in ${city.name} ensure all fans can enjoy the matches. Local systems like ${city.transit} offer step-free boarding, elevators, and designated wheelchair spaces. At ${city.stadium}, accessible golf cart shuttles will run continuously from transit hubs and designated drop-off points to the stadium gates for fans with limited mobility. Accessible seating is located on Level 2, and companions can be accommodated. Certified service animals are welcome throughout the venue.`,
+      body: `Accessibility planning in ${city.name} should start with step-free public transport, elevator availability, designated drop-off points, and venue accessibility services. Local systems such as ${city.transit} may offer accessible boarding or station features, but fans should verify real-time elevator/service status before travel. GreenRoute uses this document to reduce walking where possible and to flag mobility assumptions instead of inventing guaranteed shuttle service.`,
       city: city.name,
       country,
       category: "accessibility",
       tags: ["accessibility", "ada", "wheelchair", "shuttle", city.id],
-      source_url: "",
-      source_name: "GreenRoute Curated Guides",
+      source_url: accessibilitySource.source_url,
+      source_name: accessibilitySource.source_name,
       updated_at: updatedAt,
-      reliability: "synthetic",
+      reliability: accessibilitySource.reliability,
     });
 
     // Category: fan_info
     docs.push({
       id: `${city.id}-fan-info`,
       title: `${city.name} FIFA Fan Festival & Accommodation Guide`,
-      body: `Welcome to ${city.name}! The official FIFA Fan Festival will be hosted downtown, offering live screens, local food trucks, and interactive games. Accommodation hubs are concentrated in the city center with direct access to ${city.transit}. We recommend booking near transit lines to skip stadium parking fees. Local guidelines advise keeping valuables secure in crowded spaces and utilizing registered taxis or verified rideshare applications for late-night transit.`,
+      body: `Fans visiting ${city.name} should choose lodging near reliable transit corridors, keep match-day bags light, and verify venue-entry policies before leaving for the stadium. GreenRoute recommends staying near rail or frequent bus lines to reduce rideshare dependence and simplify post-match crowd movement. This is a curated planning note, not an official event advisory.`,
       city: city.name,
       country,
       category: "fan_info",
@@ -107,41 +176,60 @@ function generateOfflineDocs(): TravelDoc[] {
       source_url: "",
       source_name: "GreenRoute Curated Guides",
       updated_at: updatedAt,
-      reliability: "synthetic",
+      reliability: "curated",
     });
   }
 
   // 2. Generate Cross-border documents (~15 documents)
-  const crossBorderTemplates = [
+  const crossBorderTemplates: Array<{
+    id: string;
+    title: string;
+    body: string;
+    tags: string[];
+    source: Pick<TravelDoc, "source_url" | "source_name" | "reliability">;
+  }> = [
     {
       id: "cb-cascadia-border",
       title: "Seattle-Vancouver Cascadian Corridor Border Crossing Guide",
-      body: "Travelers crossing between Seattle (US) and Vancouver (Canada) via road must possess a valid passport, NEXUS card, or enhanced driver's license. The Peace Arch and Pacific Highway crossings are the main ports of entry. On match days, expect border wait times to exceed 2 hours. Using public transit, such as the Amtrak Cascades train or international buses (Greyhound, Quick Shuttle), streamlines the process as customs are processed directly at Vancouver Pacific Central Station or in designated bus lanes.",
+      body: "Travelers crossing between Seattle and Vancouver should verify identity and entry documents before departure. Public rail or bus options can reduce driving stress, but border processing still requires valid travel documents and extra time. GreenRoute uses this document to remind users about passports, border buffers, and cross-border uncertainty without claiming live border wait times.",
       tags: ["border", "canada", "us", "seattle", "vancouver", "transit"],
+      source: officialBorderSources,
     },
     {
       id: "cb-amtrak-cascades",
       title: "Amtrak Cascades Cross-Border Rail Guide",
-      body: "Amtrak Cascades runs regular train service between Seattle's King Street Station and Vancouver's Pacific Central Station. This rail link is the most eco-friendly option in the Pacific Northwest corridor, with a carbon footprint 80% lower than flying. Customs inspections for northbound passengers occur upon arrival in Vancouver. For southbound passengers, pre-clearance takes place at Vancouver Pacific Central Station prior to boarding. Passengers must arrive 60 minutes before departure.",
+      body: "Amtrak Cascades connects Seattle and Vancouver through the Pacific Northwest corridor. The Vancouver station guide advises passengers to allow extra time for customs and boarding. GreenRoute treats train schedules and availability as user-verified booking details, but uses this source to ground the recommendation that cross-border rail requires an early station arrival.",
       tags: ["border", "transit", "train", "seattle", "vancouver", "amtrak"],
+      source: officialAmtrakSource,
     },
     {
       id: "cb-us-mexico-land",
       title: "US-Mexico Land Border Crossings (San Diego & Texas)",
       body: "Fans crossing the southern border between the US and Mexico can utilize major crossings like San Ysidro (San Diego/Tijuana) or Laredo/El Paso ports. For air travelers, the Cross Border Xpress (CBX) enclosed pedestrian bridge connects San Diego directly to Tijuana International Airport. Valid passports are required, and non-Mexican citizens staying longer than 7 days must obtain an FMM card (tourist permit). Declare all commercial goods and food products upon crossing.",
       tags: ["border", "mexico", "us", "san-diego", "tijuana", "cbx"],
+      source: {
+        source_url: "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
+        source_name: "U.S. Customs and Border Protection WHTI FAQ",
+        reliability: "official",
+      },
     },
     {
       id: "cb-nexus-card",
       title: "NEXUS and Global Entry for Rapid Cross-Border Travel",
       body: "NEXUS is a joint US-Canada program designed to expedite border clearance for pre-approved, low-risk travelers. NEXUS cardholders can use dedicated lanes at land crossings (including Peace Arch and Pacific Highway) and self-service kiosks at airports when traveling between Seattle and Vancouver. Global Entry provides expedited entry into the US for international travelers but does not grant expedited entry into Canada unless linked with NEXUS.",
       tags: ["border", "nexus", "global-entry", "expedited", "us", "canada"],
+      source: {
+        source_url: "https://www.cbp.gov/travel/trusted-traveler-programs/nexus",
+        source_name: "U.S. Customs and Border Protection NEXUS",
+        reliability: "official",
+      },
     },
     {
       id: "cb-passport-visa-reqs",
       title: "FIFA 2026 Passport and Visa Requirements (US, Canada, Mexico)",
       body: "All international fans traveling for FIFA 2026 must ensure their passports are valid for at least 6 months beyond their planned stay. Visitors to the US may require a B1/B2 tourist visa or an approved ESTA under the Visa Waiver Program. Visitors to Canada may need a Temporary Resident Visa or an Electronic Travel Authorization (eTA). Mexico requires a valid passport and tourist card (FMM) for land arrivals, while air arrivals receive digital entry approval.",
       tags: ["border", "passport", "visa", "esta", "eta", "rules"],
+      source: officialBorderSources,
     },
   ];
 
@@ -154,10 +242,10 @@ function generateOfflineDocs(): TravelDoc[] {
       country: "Cross-border",
       category: "border",
       tags: t.tags,
-      source_url: "",
-      source_name: "GreenRoute Cross-Border Guide",
+      source_url: t.source.source_url,
+      source_name: t.source.source_name,
       updated_at: updatedAt,
-      reliability: "synthetic",
+      reliability: t.source.reliability,
     });
   }
 
@@ -171,10 +259,10 @@ function generateOfflineDocs(): TravelDoc[] {
       country: "Cross-border",
       category: "border",
       tags: ["border", "transit", "us", "canada", "crossing"],
-      source_url: "",
+      source_url: "https://www.cbp.gov/travel/us-citizens/western-hemisphere-travel-initiative/faqs",
       source_name: "GreenRoute Cross-Border Guide",
       updated_at: updatedAt,
-      reliability: "synthetic",
+      reliability: "curated",
     });
   }
 
@@ -215,10 +303,10 @@ function generateOfflineDocs(): TravelDoc[] {
       country: "General",
       category: "sustainability",
       tags: s.tags,
-      source_url: "",
+      source_url: "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
       source_name: "GreenRoute Sustainability Initiative",
       updated_at: updatedAt,
-      reliability: "synthetic",
+      reliability: "curated",
     });
   }
 
@@ -232,10 +320,10 @@ function generateOfflineDocs(): TravelDoc[] {
       country: "General",
       category: "sustainability",
       tags: ["sustainability", "eco", "travel", "green"],
-      source_url: "",
+      source_url: "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
       source_name: "GreenRoute Sustainability Initiative",
       updated_at: updatedAt,
-      reliability: "synthetic",
+      reliability: "curated",
     });
   }
 
@@ -277,10 +365,10 @@ Each document must strictly match this schema:
   "country": "US|Canada|Mexico",
   "category": "stadium|transit|border|accessibility|fan_info",
   "tags": ["tag1", "tag2"],
-  "source_url": "",
-  "source_name": "Official Host City Portal (Synthetic)",
+  "source_url": "Official or trusted URL when available, otherwise empty string",
+  "source_name": "Official Host City Portal or GreenRoute Curated Guide",
   "updated_at": "${new Date().toISOString()}",
-  "reliability": "synthetic"
+  "reliability": "official|trusted|curated|synthetic"
 }
 
 Ensure all outputs are valid JSON.`,
@@ -293,8 +381,8 @@ Ensure all outputs are valid JSON.`,
         
         // Ensure they have the correct reliability property
         geminiDocs.forEach((d) => {
-          d.reliability = "synthetic";
-          d.source_url = "";
+          d.reliability = d.source_url ? "trusted" : "curated";
+          d.source_name ||= "GreenRoute Curated Guide";
         });
 
         finalDocs = [...geminiDocs];

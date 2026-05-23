@@ -1,70 +1,62 @@
 # GreenRoute
 
-GreenRoute is an eco-focused World Cup travel planner for comparing routes, estimating carbon impact, and building match-day itineraries across host cities.
+GreenRoute is being reshaped into a task-oriented travel agent for 2026 World Cup fans. The target judged build is for the Google Cloud Rapid Agent Hackathon, Elastic partner track, with Seattle ↔ Vancouver as the flagship corridor.
 
-## What It Does
+## Start Here After A Reset
 
-- Compares travel options across train, bus, flight, and mixed-mode routes
-- Builds match-day itineraries with transit timing and route assumptions
-- Grounds source references in travel docs, stadium details, and accessibility guidance
-- Supports follow-up replans with revision history and preserved context
-- Falls back to the mock planner whenever the Gemini agent or retrieval layer is unavailable
+Read these in order:
 
-## Backend
+1. `docs/ARCHITECTURE_PLAN.md`
+2. `docs/COMPLIANCE_BRIEF.md`
+3. `docs/IMPLEMENTATION_ROADMAP.md`
+4. `docs/DEMO_AND_JUDGING_RUNBOOK.md`
 
-The planning API now uses a layered backend:
+These files are the canonical recovery set.
 
-- Gemini function-calling agent for the primary plan generation path
-- Optional Elasticsearch retrieval for travel document lookup
-- Shared validation for the final `TripPlan` response shape
-- Mock planner fallback at every layer when the agent or retrieval path fails
+## Current reality
 
-Replans preserve the previous trip context and show:
+- Target track: Elastic
+- Compliance posture: strict
+- Canonical target stack: hosted web UI + Cloud Run glue + Google Cloud Agent Builder + Elastic MCP + Secret Manager
+- Current codebase status: prototype
 
-- `Replanned from previous itinerary`
-- a compact revision history
-- source grouping for `New in this replan` and `Used before`
+The existing Next.js app, Gemini orchestration, direct Elastic code, and generated corpus are useful reference material, especially for UI reuse and response-shape ideas. They are not the final judged architecture by themselves.
 
-## Setup
+## What GreenRoute is
 
-1. Install dependencies with `pnpm install`
-2. Copy `.env.example` to `.env`
-3. Add the required environment variables:
+GreenRoute should present as a travel agent that helps a fan:
+
+- search trusted travel context
+- compare route tradeoffs
+- build a match-day itinerary
+- replan when constraints change
+
+It is not a booking engine, not a legal advisor, and not a generic chat app.
+
+## Where implementation should start
+
+Start with the canonical docs, then the Seattle ↔ Vancouver source/provenance baseline, then the judged integrations:
+
+1. Documentation and compliance baseline
+2. Corpus and provenance setup
+3. Elastic MCP integration
+4. Google Cloud Agent Builder integration
+5. Response contract and UI integration
+
+Do not resume feature work from the old mock-first or all-16-cities-first planning docs.
+
+## Prototype dev commands
+
+Until the rebuild is complete, the current app can still be inspected locally with:
 
 ```bash
-GEMINI_API_KEY=
-ELASTIC_API_KEY=
-ELASTIC_ENDPOINT=
-ELASTIC_INDEX=greenroute_travel_docs
-NEXT_PUBLIC_APP_URL=
-USE_MOCK_AGENT=true
-```
-
-`USE_MOCK_AGENT=true` keeps the app on the reliable mock path. Set it to `false` to use Gemini when your API key is ready.
-
-## Development
-
-```bash
+pnpm install
 pnpm dev
 ```
 
-Open `http://localhost:3000`.
-
-## Validation
+Validation for the current prototype:
 
 ```bash
 pnpm lint
 pnpm build
 ```
-
-## Tech Stack
-
-- Next.js 16
-- React 19
-- TypeScript
-- Tailwind CSS 4
-- Lucide React
-- Zod
-- Google Gemini
-- Elasticsearch
-
