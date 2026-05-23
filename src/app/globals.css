@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf9f6; /* Warm Alabaster */
+  --foreground: #1e251f; /* Deep Charcoal/Pine */
+  
+  --brand-50: #f4f7f4;
+  --brand-100: #e8efe8;  /* Sage Green highlight */
+  --brand-200: #d0dcd0;
+  --brand-500: #2e4f32;  /* Muted Forest Green */
+  --brand-600: #243e27;
+  --brand-700: #1a2c1c;
+  
+  --accent-50: #fbf9f4;
+  --accent-100: #f4eedf; /* Muted Sand */
+  --accent-500: #8b7355; /* Warm Brass/Gold */
+  --accent-600: #705c44;
+
+  --card: #ffffff;
+  --card-foreground: #1e251f;
+  
+  --border: #e6e4df; /* Thin Warm Gray */
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-outfit), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  
+  --color-brand-50: var(--brand-50);
+  --color-brand-100: var(--brand-100);
+  --color-brand-200: var(--brand-200);
+  --color-brand-500: var(--brand-500);
+  --color-brand-600: var(--brand-600);
+  --color-brand-700: var(--brand-700);
+  
+  --color-accent-50: var(--accent-50);
+  --color-accent-100: var(--accent-100);
+  --color-accent-500: var(--accent-500);
+  --color-accent-600: var(--accent-600);
+  
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Editorial Travel Magazine styling and effects */
+.editorial-shadow {
+  box-shadow: 0 4px 20px -2px rgba(46, 79, 50, 0.04), 0 2px 6px -1px rgba(0, 0, 0, 0.02);
+}
+
+.editorial-shadow-hover {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.editorial-shadow-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -4px rgba(46, 79, 50, 0.06), 0 4px 12px -2px rgba(0, 0, 0, 0.03);
+  border-color: var(--brand-200);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(230, 228, 223, 0.8);
+}
+
+.timeline-glow {
+  box-shadow: 0 0 14px 2px rgba(46, 79, 50, 0.1);
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.pulse-slow {
+  animation: pulse-slow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+
